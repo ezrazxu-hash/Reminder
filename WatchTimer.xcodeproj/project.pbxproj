@@ -1,0 +1,477 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* WatchTimerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001 /* WatchTimerApp.swift */; };
+		A10000000000000000000002 /* AppContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002 /* AppContainer.swift */; };
+		A10000000000000000000003 /* AlertStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000003 /* AlertStyle.swift */; };
+		A10000000000000000000004 /* TimerUnit.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000004 /* TimerUnit.swift */; };
+		A10000000000000000000005 /* ReminderOccurrence.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000005 /* ReminderOccurrence.swift */; };
+		A10000000000000000000006 /* OccurrenceCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006 /* OccurrenceCalculator.swift */; };
+		A10000000000000000000007 /* TimerUnitRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000007 /* TimerUnitRepository.swift */; };
+		A10000000000000000000008 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000008 /* AppSettings.swift */; };
+		A10000000000000000000009 /* ReminderHistoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000009 /* ReminderHistoryStore.swift */; };
+		A1000000000000000000000A /* NotificationScheduling.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000A /* NotificationScheduling.swift */; };
+		A1000000000000000000000B /* WatchNotificationScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000B /* WatchNotificationScheduler.swift */; };
+		A1000000000000000000000C /* TimerUnitListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000C /* TimerUnitListViewModel.swift */; };
+		A1000000000000000000000D /* TimerUnitEditorViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000D /* TimerUnitEditorViewModel.swift */; };
+		A1000000000000000000000E /* TimerUnitListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000E /* TimerUnitListView.swift */; };
+		A1000000000000000000000F /* TimerUnitDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000F /* TimerUnitDetailView.swift */; };
+		A10000000000000000000010 /* TimerUnitEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000010 /* TimerUnitEditorView.swift */; };
+		A10000000000000000000011 /* ReminderHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000011 /* ReminderHistoryView.swift */; };
+		A10000000000000000000012 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000012 /* Assets.xcassets */; };
+		A10000000000000000000013 /* TimerUnitRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000015 /* TimerUnitRecord.swift */; };
+		A10000000000000000000014 /* ReminderHistoryRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000016 /* ReminderHistoryRecord.swift */; };
+		A10000000000000000000015 /* SwiftDataTimerUnitRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000017 /* SwiftDataTimerUnitRepository.swift */; };
+		A10000000000000000000016 /* OccurrenceCalculatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000018 /* OccurrenceCalculatorTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A80000000000000000000002 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A60000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A50000000000000000000001;
+			remoteInfo = WatchTimer;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A20000000000000000000001 /* WatchTimerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchTimerApp.swift; sourceTree = "<group>"; };
+		A20000000000000000000002 /* AppContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppContainer.swift; sourceTree = "<group>"; };
+		A20000000000000000000003 /* AlertStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertStyle.swift; sourceTree = "<group>"; };
+		A20000000000000000000004 /* TimerUnit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerUnit.swift; sourceTree = "<group>"; };
+		A20000000000000000000005 /* ReminderOccurrence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderOccurrence.swift; sourceTree = "<group>"; };
+		A20000000000000000000006 /* OccurrenceCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OccurrenceCalculator.swift; sourceTree = "<group>"; };
+		A20000000000000000000007 /* TimerUnitRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerUnitRepository.swift; sourceTree = "<group>"; };
+		A20000000000000000000008 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		A20000000000000000000009 /* ReminderHistoryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderHistoryStore.swift; sourceTree = "<group>"; };
+		A2000000000000000000000A /* NotificationScheduling.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationScheduling.swift; sourceTree = "<group>"; };
+		A2000000000000000000000B /* WatchNotificationScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchNotificationScheduler.swift; sourceTree = "<group>"; };
+		A2000000000000000000000C /* TimerUnitListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerUnitListViewModel.swift; sourceTree = "<group>"; };
+		A2000000000000000000000D /* TimerUnitEditorViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerUnitEditorViewModel.swift; sourceTree = "<group>"; };
+		A2000000000000000000000E /* TimerUnitListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerUnitListView.swift; sourceTree = "<group>"; };
+		A2000000000000000000000F /* TimerUnitDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerUnitDetailView.swift; sourceTree = "<group>"; };
+		A20000000000000000000010 /* TimerUnitEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerUnitEditorView.swift; sourceTree = "<group>"; };
+		A20000000000000000000011 /* ReminderHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderHistoryView.swift; sourceTree = "<group>"; };
+		A20000000000000000000012 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A20000000000000000000013 /* WatchTimer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = WatchTimer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000000000000000000014 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A20000000000000000000015 /* TimerUnitRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerUnitRecord.swift; sourceTree = "<group>"; };
+		A20000000000000000000016 /* ReminderHistoryRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderHistoryRecord.swift; sourceTree = "<group>"; };
+		A20000000000000000000017 /* SwiftDataTimerUnitRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataTimerUnitRepository.swift; sourceTree = "<group>"; };
+		A20000000000000000000018 /* OccurrenceCalculatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OccurrenceCalculatorTests.swift; sourceTree = "<group>"; };
+		A20000000000000000000019 /* WatchTimerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = WatchTimerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A30000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A30000000000000000000004 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A40000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A40000000000000000000002 /* WatchTimerWatchApp */,
+				A4000000000000000000000A /* WatchTimerTests */,
+				A40000000000000000000008 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A40000000000000000000002 /* WatchTimerWatchApp */ = {
+			isa = PBXGroup;
+			children = (
+				A40000000000000000000003 /* App */,
+				A40000000000000000000004 /* Domain */,
+				A40000000000000000000005 /* Persistence */,
+				A40000000000000000000006 /* Services */,
+				A40000000000000000000007 /* ViewModels */,
+				A40000000000000000000009 /* Views */,
+				A20000000000000000000012 /* Assets.xcassets */,
+				A20000000000000000000014 /* Info.plist */,
+			);
+			path = WatchTimerWatchApp;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000003 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000001 /* WatchTimerApp.swift */,
+				A20000000000000000000002 /* AppContainer.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000004 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000003 /* AlertStyle.swift */,
+				A20000000000000000000004 /* TimerUnit.swift */,
+				A20000000000000000000005 /* ReminderOccurrence.swift */,
+				A20000000000000000000006 /* OccurrenceCalculator.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000005 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000007 /* TimerUnitRepository.swift */,
+				A20000000000000000000015 /* TimerUnitRecord.swift */,
+				A20000000000000000000016 /* ReminderHistoryRecord.swift */,
+				A20000000000000000000017 /* SwiftDataTimerUnitRepository.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000006 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000008 /* AppSettings.swift */,
+				A20000000000000000000009 /* ReminderHistoryStore.swift */,
+				A2000000000000000000000A /* NotificationScheduling.swift */,
+				A2000000000000000000000B /* WatchNotificationScheduler.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000007 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000000C /* TimerUnitListViewModel.swift */,
+				A2000000000000000000000D /* TimerUnitEditorViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000008 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000013 /* WatchTimer.app */,
+				A20000000000000000000019 /* WatchTimerTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000009 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000000E /* TimerUnitListView.swift */,
+				A2000000000000000000000F /* TimerUnitDetailView.swift */,
+				A20000000000000000000010 /* TimerUnitEditorView.swift */,
+				A20000000000000000000011 /* ReminderHistoryView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A4000000000000000000000A /* WatchTimerTests */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000018 /* OccurrenceCalculatorTests.swift */,
+			);
+			path = WatchTimerTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A50000000000000000000001 /* WatchTimer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A60000000000000000000002 /* Build configuration list for PBXNativeTarget "WatchTimer" */;
+			buildPhases = (
+				A30000000000000000000002 /* Sources */,
+				A30000000000000000000001 /* Frameworks */,
+				A30000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WatchTimer;
+			productName = WatchTimer;
+			productReference = A20000000000000000000013 /* WatchTimer.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A50000000000000000000002 /* WatchTimerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A60000000000000000000004 /* Build configuration list for PBXNativeTarget "WatchTimerTests" */;
+			buildPhases = (
+				A30000000000000000000005 /* Sources */,
+				A30000000000000000000004 /* Frameworks */,
+				A30000000000000000000006 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A80000000000000000000001 /* PBXTargetDependency */,
+			);
+			name = WatchTimerTests;
+			productName = WatchTimerTests;
+			productReference = A20000000000000000000019 /* WatchTimerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A60000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					A50000000000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					A50000000000000000000002 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = A50000000000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = A60000000000000000000003 /* Build configuration list for PBXProject "WatchTimer" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A40000000000000000000001;
+			productRefGroup = A40000000000000000000008 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A50000000000000000000001 /* WatchTimer */,
+				A50000000000000000000002 /* WatchTimerTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A30000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000012 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A30000000000000000000006 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A30000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000001 /* WatchTimerApp.swift in Sources */,
+				A10000000000000000000002 /* AppContainer.swift in Sources */,
+				A10000000000000000000003 /* AlertStyle.swift in Sources */,
+				A10000000000000000000004 /* TimerUnit.swift in Sources */,
+				A10000000000000000000005 /* ReminderOccurrence.swift in Sources */,
+				A10000000000000000000006 /* OccurrenceCalculator.swift in Sources */,
+				A10000000000000000000007 /* TimerUnitRepository.swift in Sources */,
+				A10000000000000000000008 /* AppSettings.swift in Sources */,
+				A10000000000000000000009 /* ReminderHistoryStore.swift in Sources */,
+				A1000000000000000000000A /* NotificationScheduling.swift in Sources */,
+				A1000000000000000000000B /* WatchNotificationScheduler.swift in Sources */,
+				A1000000000000000000000C /* TimerUnitListViewModel.swift in Sources */,
+				A1000000000000000000000D /* TimerUnitEditorViewModel.swift in Sources */,
+				A1000000000000000000000E /* TimerUnitListView.swift in Sources */,
+				A1000000000000000000000F /* TimerUnitDetailView.swift in Sources */,
+				A10000000000000000000010 /* TimerUnitEditorView.swift in Sources */,
+				A10000000000000000000011 /* ReminderHistoryView.swift in Sources */,
+				A10000000000000000000013 /* TimerUnitRecord.swift in Sources */,
+				A10000000000000000000014 /* ReminderHistoryRecord.swift in Sources */,
+				A10000000000000000000015 /* SwiftDataTimerUnitRepository.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A30000000000000000000005 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000016 /* OccurrenceCalculatorTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A80000000000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A50000000000000000000001 /* WatchTimer */;
+			targetProxy = A80000000000000000000002 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A70000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+					DEVELOPMENT_TEAM = 2Z4N6R496T;
+					GENERATE_INFOPLIST_FILE = NO;
+					INFOPLIST_FILE = WatchTimerWatchApp/Info.plist;
+					INFOPLIST_KEY_CFBundleDisplayName = Reminder;
+					INFOPLIST_KEY_CFBundleName = Reminder;
+					LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zxu.WatchTimer.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_ENABLE_TESTABILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		A70000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+					DEVELOPMENT_TEAM = 2Z4N6R496T;
+					GENERATE_INFOPLIST_FILE = NO;
+					INFOPLIST_FILE = WatchTimerWatchApp/Info.plist;
+					INFOPLIST_KEY_CFBundleDisplayName = Reminder;
+					INFOPLIST_KEY_CFBundleName = Reminder;
+					LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zxu.WatchTimer.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		A70000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = watchos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A70000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				SDKROOT = watchos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A70000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.WatchTimerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "";
+			};
+			name = Debug;
+		};
+		A70000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.WatchTimerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A60000000000000000000002 /* Build configuration list for PBXNativeTarget "WatchTimer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A70000000000000000000001 /* Debug */,
+				A70000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A60000000000000000000003 /* Build configuration list for PBXProject "WatchTimer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A70000000000000000000003 /* Debug */,
+				A70000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A60000000000000000000004 /* Build configuration list for PBXNativeTarget "WatchTimerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A70000000000000000000005 /* Debug */,
+				A70000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A60000000000000000000001 /* Project object */;
+}
