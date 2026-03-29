@@ -9,16 +9,19 @@ final class TimerUnitListViewModel: ObservableObject {
 
     private let repository: TimerUnitRepository
     private let scheduler: NotificationScheduling
+    private let syncService: DeviceSyncing?
     let settings: AppSettings
 
     init(
         repository: TimerUnitRepository,
         scheduler: NotificationScheduling,
-        settings: AppSettings
+        settings: AppSettings,
+        syncService: DeviceSyncing? = nil
     ) {
         self.repository = repository
         self.scheduler = scheduler
         self.settings = settings
+        self.syncService = syncService
         reload()
     }
 
@@ -32,6 +35,7 @@ final class TimerUnitListViewModel: ObservableObject {
                 try repository.toggle(id: timerUnit.id, enabled: !timerUnit.enabled)
                 reload()
                 await scheduler.refreshSchedule()
+                await syncService?.pushCurrentState()
             } catch {
                 errorMessage = "更新失败"
             }
@@ -45,6 +49,7 @@ final class TimerUnitListViewModel: ObservableObject {
                 await scheduler.cancelNotifications(for: timerUnit.id)
                 reload()
                 await scheduler.refreshSchedule()
+                await syncService?.pushCurrentState()
             } catch {
                 errorMessage = "删除失败"
             }

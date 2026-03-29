@@ -189,13 +189,45 @@ Reminder 是一个 Apple Watch 定时提醒器 MVP。
 - 启动运行
 - 创建和编辑定时单元
 - 发送快速测试提醒
+- 构建 iPhone 版本
+- 安装到 iPhone 模拟器
+- 作为 companion 包把 Watch App 嵌入 iPhone App
+- 在 iPhone 与 Watch 端显示同步状态
 
-当前仍在重点验证和持续修正的部分：
+## 当前收口清单
 
-- 定时提醒在模拟器中的稳定触发
-- 重叠提醒的合并策略
-- 待调度通知数量控制
-- 历史记录与真实系统调度的一致性
+### 已成立
+
+- `TimerUnit`、`OccurrenceCalculator`、SwiftData 持久化等核心业务逻辑已经成型
+- Watch 端本地提醒与快速测试提醒链路可运行
+- iPhone 端列表、编辑、新建等主流程已成型
+- iPhone target 与 Watch target 都可以单独构建、安装、启动
+- iPhone 包内已经包含 `Watch/Reminder.app`
+- 双端同步状态提示与诊断信息已经接入界面和本地偏好设置
+- iPhone 端图标资源已经补齐
+
+### 仍需收口
+
+- 真机/标准 Xcode 运行链下的 companion 安装关系
+- `WatchConnectivity` 在 companion 正常安装后的端到端同步验证
+- Watch 端定时提醒在真实设备上的稳定性回归
+- iPhone 端是否需要承担通知调度职责的产品决策
+- iPad 图标尺寸还有告警，需要再补 1x 资源以消除构建警告
+
+### 当前阻塞
+
+- `simctl` 方式安装到模拟器时，系统仍未把当前双端实例识别成可通信的 companion 对
+- 当前诊断结果为：
+  - iPhone 端：`同步失败`，详情 `Watch app is not installed.`
+  - Watch 端：`未连接到 iPhone`，详情 `请先打开手机端 Reminder`
+- 这说明当前主要阻塞已不在业务逻辑，而在 companion 安装链和系统识别关系
+
+### 下一步建议
+
+- 用 Xcode 直接选择真实 `iPhone + Apple Watch` 或配对模拟器运行 `ReminderiOS`
+- 优先验证系统是否会自动安装 companion Watch App
+- companion 安装链确认无误后，再回归双端数据同步
+- 同步验证通过后，再回到提醒稳定性与产品体验打磨
 
 ## 相关文档
 

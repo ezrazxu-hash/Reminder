@@ -46,7 +46,7 @@ extension Array where Element == TimerUnit {
     static var sampleData: [TimerUnit] {
         [
             TimerUnit(
-                id: UUID(),
+                id: UUID(uuidString: "A3E9D0A0-9842-4E37-8D36-5188940CF001")!,
                 name: "工作日喝水",
                 enabled: true,
                 startDate: Date(),
@@ -64,4 +64,10 @@ extension Array where Element == TimerUnit {
             )
         ]
     }
+}
+
+struct TimerUnitSyncEnvelope: Codable {
+    let sourceDevice: String
+    let snapshotDate: Date
+    let timerUnits: [TimerUnit]
 }

@@ -5,6 +5,7 @@ protocol TimerUnitRepository: AnyObject {
     func fetchAll() -> [TimerUnit]
     func fetchEnabled() -> [TimerUnit]
     func save(_ timerUnit: TimerUnit) throws
+    func replaceAll(with timerUnits: [TimerUnit]) throws
     func delete(id: UUID) throws
     func toggle(id: UUID, enabled: Bool) throws
 }
@@ -43,6 +44,14 @@ final class InMemoryTimerUnitRepository: TimerUnitRepository {
         }
 
         storage.append(timerUnit)
+    }
+
+    func replaceAll(with timerUnits: [TimerUnit]) throws {
+        guard timerUnits.count <= maxCount else {
+            throw TimerUnitRepositoryError.limitReached
+        }
+
+        storage = timerUnits
     }
 
     func delete(id: UUID) throws {

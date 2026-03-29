@@ -47,6 +47,34 @@ final class SwiftDataTimerUnitRepository: TimerUnitRepository {
         try context.save()
     }
 
+    func replaceAll(with timerUnits: [TimerUnit]) throws {
+        guard timerUnits.count <= maxCount else {
+            throw TimerUnitRepositoryError.limitReached
+        }
+
+        let existingRecords = (try? context.fetch(FetchDescriptor<TimerUnitRecord>())) ?? []
+        let incomingIDs = Set(timerUnits.map(\.id))
+
+        for record in existingRecords where !incomingIDs.contains(record.id) {
+            context.delete(record)
+        }
+
+        for timerUnit in timerUnits {
+            let timerUnitID = timerUnit.id
+            let descriptor = FetchDescriptor<TimerUnitRecord>(
+                predicate: #Predicate { $0.id == timerUnitID }
+            )
+
+            if let existing = try context.fetch(descriptor).first {
+                existing.apply(timerUnit)
+            } else {
+                context.insert(TimerUnitRecord(timerUnit: timerUnit))
+            }
+        }
+
+        try context.save()
+    }
+
     func delete(id: UUID) throws {
         let targetID = id
         let descriptor = FetchDescriptor<TimerUnitRecord>(

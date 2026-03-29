@@ -5,6 +5,7 @@ struct TimerUnitListView: View {
     let makeEditorViewModel: (TimerUnit) -> TimerUnitEditorViewModel
     let makeDetailEditorViewModel: (TimerUnit) -> TimerUnitEditorViewModel
     @ObservedObject var historyStore: ReminderHistoryStore
+    @ObservedObject var syncStatus: SyncStatusStore
 
     @State private var isPresentingEditor = false
     @State private var draft = TimerUnit(
@@ -41,6 +42,22 @@ struct TimerUnitListView: View {
 
     var body: some View {
         List {
+            Section("同步状态") {
+                VStack(alignment: .leading, spacing: 4) {
+                    HStack {
+                        Image(systemName: syncStatus.isSyncing ? "arrow.triangle.2.circlepath" : "iphone.and.arrow.forward")
+                            .foregroundStyle(syncStatus.isSyncing ? .orange : .green)
+                        Text(syncStatus.message)
+                    }
+
+                    if let detail = syncStatus.detail {
+                        Text(detail)
+                            .font(.footnote)
+                            .foregroundStyle(.secondary)
+                    }
+                }
+            }
+
             Section("定时单元") {
                 ForEach(viewModel.timerUnits) { timerUnit in
                     NavigationLink {

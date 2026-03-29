@@ -29,6 +29,24 @@
 		A10000000000000000000014 /* ReminderHistoryRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000016 /* ReminderHistoryRecord.swift */; };
 		A10000000000000000000015 /* SwiftDataTimerUnitRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000017 /* SwiftDataTimerUnitRepository.swift */; };
 		A10000000000000000000016 /* OccurrenceCalculatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000018 /* OccurrenceCalculatorTests.swift */; };
+		B10000000000000000000001 /* ReminderiOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000001 /* ReminderiOSApp.swift */; };
+		B10000000000000000000002 /* ReminderiOSContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000002 /* ReminderiOSContainer.swift */; };
+		B10000000000000000000003 /* NoOpNotificationScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000003 /* NoOpNotificationScheduler.swift */; };
+		B10000000000000000000004 /* ReminderPhoneListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000004 /* ReminderPhoneListView.swift */; };
+		B10000000000000000000005 /* ReminderPhoneEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000005 /* ReminderPhoneEditorView.swift */; };
+		B10000000000000000000006 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000006 /* Assets.xcassets */; };
+		B10000000000000000000007 /* AlertStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000003 /* AlertStyle.swift */; };
+		B10000000000000000000008 /* TimerUnit.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000004 /* TimerUnit.swift */; };
+		B10000000000000000000009 /* ReminderOccurrence.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000005 /* ReminderOccurrence.swift */; };
+		B1000000000000000000000A /* TimerUnitRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000007 /* TimerUnitRepository.swift */; };
+		B1000000000000000000000B /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000008 /* AppSettings.swift */; };
+		B1000000000000000000000C /* NotificationScheduling.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000A /* NotificationScheduling.swift */; };
+		B1000000000000000000000D /* TimerUnitListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000C /* TimerUnitListViewModel.swift */; };
+		B1000000000000000000000E /* TimerUnitEditorViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000D /* TimerUnitEditorViewModel.swift */; };
+		B1000000000000000000000F /* TimerUnitRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000015 /* TimerUnitRecord.swift */; };
+		B10000000000000000000010 /* ReminderHistoryRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000016 /* ReminderHistoryRecord.swift */; };
+		B10000000000000000000011 /* SwiftDataTimerUnitRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000017 /* SwiftDataTimerUnitRepository.swift */; };
+		B10000000000000000000012 /* Reminder.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = A20000000000000000000013 /* Reminder.app */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -39,7 +57,28 @@
 			remoteGlobalIDString = A50000000000000000000001;
 			remoteInfo = Reminder;
 		};
+		B80000000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A60000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A50000000000000000000001;
+			remoteInfo = Reminder;
+		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		B30000000000000000000004 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				B10000000000000000000012 /* Reminder.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		A20000000000000000000001 /* ReminderApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderApp.swift; sourceTree = "<group>"; };
@@ -67,6 +106,14 @@
 		A20000000000000000000017 /* SwiftDataTimerUnitRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataTimerUnitRepository.swift; sourceTree = "<group>"; };
 		A20000000000000000000018 /* OccurrenceCalculatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OccurrenceCalculatorTests.swift; sourceTree = "<group>"; };
 		A20000000000000000000019 /* ReminderTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = ReminderTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B20000000000000000000001 /* ReminderiOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderiOSApp.swift; sourceTree = "<group>"; };
+		B20000000000000000000002 /* ReminderiOSContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderiOSContainer.swift; sourceTree = "<group>"; };
+		B20000000000000000000003 /* NoOpNotificationScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoOpNotificationScheduler.swift; sourceTree = "<group>"; };
+		B20000000000000000000004 /* ReminderPhoneListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderPhoneListView.swift; sourceTree = "<group>"; };
+		B20000000000000000000005 /* ReminderPhoneEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderPhoneEditorView.swift; sourceTree = "<group>"; };
+		B20000000000000000000006 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B20000000000000000000007 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B20000000000000000000008 /* ReminderiOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = ReminderiOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -84,6 +131,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		B30000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -91,7 +145,8 @@
 			isa = PBXGroup;
 			children = (
 				A40000000000000000000002 /* WatchTimerWatchApp */,
-				A4000000000000000000000A /* ReminderTests */,
+				B40000000000000000000001 /* ReminderiOSApp */,
+				A4000000000000000000000A /* WatchTimerTests */,
 				A40000000000000000000008 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -166,6 +221,7 @@
 			isa = PBXGroup;
 			children = (
 				A20000000000000000000013 /* Reminder.app */,
+				B20000000000000000000008 /* ReminderiOS.app */,
 				A20000000000000000000019 /* ReminderTests.xctest */,
 			);
 			name = Products;
@@ -182,12 +238,50 @@
 			path = Views;
 			sourceTree = "<group>";
 		};
-		A4000000000000000000000A /* ReminderTests */ = {
+		A4000000000000000000000A /* WatchTimerTests */ = {
 			isa = PBXGroup;
 			children = (
 				A20000000000000000000018 /* OccurrenceCalculatorTests.swift */,
 			);
 			path = WatchTimerTests;
+			sourceTree = "<group>";
+		};
+		B40000000000000000000001 /* ReminderiOSApp */ = {
+			isa = PBXGroup;
+			children = (
+				B40000000000000000000002 /* App */,
+				B40000000000000000000003 /* Services */,
+				B40000000000000000000004 /* Views */,
+				B20000000000000000000006 /* Assets.xcassets */,
+				B20000000000000000000007 /* Info.plist */,
+			);
+			path = ReminderiOSApp;
+			sourceTree = "<group>";
+		};
+		B40000000000000000000002 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B20000000000000000000001 /* ReminderiOSApp.swift */,
+				B20000000000000000000002 /* ReminderiOSContainer.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		B40000000000000000000003 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B20000000000000000000003 /* NoOpNotificationScheduler.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		B40000000000000000000004 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B20000000000000000000004 /* ReminderPhoneListView.swift */,
+				B20000000000000000000005 /* ReminderPhoneEditorView.swift */,
+			);
+			path = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -228,6 +322,25 @@
 			productReference = A20000000000000000000019 /* ReminderTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
+		B50000000000000000000001 /* ReminderiOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B60000000000000000000001 /* Build configuration list for PBXNativeTarget "ReminderiOS" */;
+			buildPhases = (
+				B30000000000000000000003 /* Sources */,
+				B30000000000000000000001 /* Frameworks */,
+				B30000000000000000000002 /* Resources */,
+				B30000000000000000000004 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B80000000000000000000002 /* PBXTargetDependency */,
+			);
+			name = ReminderiOS;
+			productName = ReminderiOS;
+			productReference = B20000000000000000000008 /* ReminderiOS.app */;
+			productType = "com.apple.product-type.application";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -245,9 +358,12 @@
 						CreatedOnToolsVersion = 16.0;
 						TestTargetID = A50000000000000000000001;
 					};
+					B50000000000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
 				};
 			};
-			buildConfigurationList = A60000000000000000000003 /* Build configuration list for PBXProject "Reminder" */;
+			buildConfigurationList = A60000000000000000000003 /* Build configuration list for PBXProject "WatchTimer" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -262,6 +378,7 @@
 			targets = (
 				A50000000000000000000001 /* Reminder */,
 				A50000000000000000000002 /* ReminderTests */,
+				B50000000000000000000001 /* ReminderiOS */,
 			);
 		};
 /* End PBXProject section */
@@ -279,6 +396,14 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B30000000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000000000000000000006 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -320,6 +445,29 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		B30000000000000000000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000000000000000000001 /* ReminderiOSApp.swift in Sources */,
+				B10000000000000000000002 /* ReminderiOSContainer.swift in Sources */,
+				B10000000000000000000003 /* NoOpNotificationScheduler.swift in Sources */,
+				B10000000000000000000004 /* ReminderPhoneListView.swift in Sources */,
+				B10000000000000000000005 /* ReminderPhoneEditorView.swift in Sources */,
+				B10000000000000000000007 /* AlertStyle.swift in Sources */,
+				B10000000000000000000008 /* TimerUnit.swift in Sources */,
+				B10000000000000000000009 /* ReminderOccurrence.swift in Sources */,
+				B1000000000000000000000A /* TimerUnitRepository.swift in Sources */,
+				B1000000000000000000000B /* AppSettings.swift in Sources */,
+				B1000000000000000000000C /* NotificationScheduling.swift in Sources */,
+				B1000000000000000000000D /* TimerUnitListViewModel.swift in Sources */,
+				B1000000000000000000000E /* TimerUnitEditorViewModel.swift in Sources */,
+				B1000000000000000000000F /* TimerUnitRecord.swift in Sources */,
+				B10000000000000000000010 /* ReminderHistoryRecord.swift in Sources */,
+				B10000000000000000000011 /* SwiftDataTimerUnitRepository.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -327,6 +475,11 @@
 			isa = PBXTargetDependency;
 			target = A50000000000000000000001 /* Reminder */;
 			targetProxy = A80000000000000000000002 /* PBXContainerItemProxy */;
+		};
+		B80000000000000000000002 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A50000000000000000000001 /* Reminder */;
+			targetProxy = B80000000000000000000001 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -339,12 +492,12 @@
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-					DEVELOPMENT_TEAM = 2Z4N6R496T;
-					GENERATE_INFOPLIST_FILE = NO;
-					INFOPLIST_FILE = WatchTimerWatchApp/Info.plist;
-					INFOPLIST_KEY_CFBundleDisplayName = Reminder;
-					INFOPLIST_KEY_CFBundleName = Reminder;
-					LD_RUNPATH_SEARCH_PATHS = (
+				DEVELOPMENT_TEAM = 2Z4N6R496T;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WatchTimerWatchApp/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Reminder;
+				INFOPLIST_KEY_CFBundleName = Reminder;
+				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
@@ -368,12 +521,12 @@
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-					DEVELOPMENT_TEAM = 2Z4N6R496T;
-					GENERATE_INFOPLIST_FILE = NO;
-					INFOPLIST_FILE = WatchTimerWatchApp/Info.plist;
-					INFOPLIST_KEY_CFBundleDisplayName = Reminder;
-					INFOPLIST_KEY_CFBundleName = Reminder;
-					LD_RUNPATH_SEARCH_PATHS = (
+				DEVELOPMENT_TEAM = 2Z4N6R496T;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WatchTimerWatchApp/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Reminder;
+				INFOPLIST_KEY_CFBundleName = Reminder;
+				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
@@ -415,6 +568,7 @@
 				BUNDLE_LOADER = "";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2Z4N6R496T;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.zxu.ReminderTests;
@@ -431,6 +585,7 @@
 				BUNDLE_LOADER = "";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2Z4N6R496T;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.zxu.ReminderTests;
@@ -438,6 +593,54 @@
 				SDKROOT = watchos;
 				SWIFT_VERSION = 5.0;
 				TEST_HOST = "";
+			};
+			name = Release;
+		};
+		B70000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2Z4N6R496T;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ReminderiOSApp/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Reminder;
+				INFOPLIST_KEY_CFBundleName = ReminderiOS;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zxu.Reminder;
+				PRODUCT_NAME = ReminderiOS;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B70000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2Z4N6R496T;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ReminderiOSApp/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Reminder;
+				INFOPLIST_KEY_CFBundleName = ReminderiOS;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zxu.Reminder;
+				PRODUCT_NAME = ReminderiOS;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
@@ -453,7 +656,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		A60000000000000000000003 /* Build configuration list for PBXProject "Reminder" */ = {
+		A60000000000000000000003 /* Build configuration list for PBXProject "WatchTimer" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				A70000000000000000000003 /* Debug */,
@@ -467,6 +670,15 @@
 			buildConfigurations = (
 				A70000000000000000000005 /* Debug */,
 				A70000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B60000000000000000000001 /* Build configuration list for PBXNativeTarget "ReminderiOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B70000000000000000000001 /* Debug */,
+				B70000000000000000000002 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

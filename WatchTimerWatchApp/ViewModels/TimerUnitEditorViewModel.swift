@@ -10,15 +10,18 @@ final class TimerUnitEditorViewModel: ObservableObject {
 
     private let repository: TimerUnitRepository
     private let scheduler: NotificationScheduling
+    private let syncService: DeviceSyncing?
 
     init(
         timerUnit: TimerUnit,
         repository: TimerUnitRepository,
-        scheduler: NotificationScheduling
+        scheduler: NotificationScheduling,
+        syncService: DeviceSyncing? = nil
     ) {
         self.draft = timerUnit
         self.repository = repository
         self.scheduler = scheduler
+        self.syncService = syncService
     }
 
     func save() {
@@ -40,6 +43,7 @@ final class TimerUnitEditorViewModel: ObservableObject {
 
                 Task {
                     await scheduler.refreshSchedule()
+                    await syncService?.pushCurrentState()
                 }
             } catch TimerUnitRepositoryError.limitReached {
                 isSaving = false
