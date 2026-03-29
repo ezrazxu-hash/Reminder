@@ -1,4 +1,4 @@
-# WatchTimer 测试用例
+# Reminder 测试用例
 
 ## 说明
 

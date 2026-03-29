@@ -1,4 +1,4 @@
-# WatchTimer MVP Architecture
+# Reminder MVP Architecture
 
 ## Goals
 

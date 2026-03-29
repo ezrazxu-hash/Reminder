@@ -1,6 +1,6 @@
 import Foundation
 import XCTest
-@testable import WatchTimer
+@testable import Reminder
 
 final class OccurrenceCalculatorTests: XCTestCase {
     private var calendar: Calendar!

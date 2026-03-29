@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct WatchTimerApp: App {
+struct ReminderApp: App {
     @StateObject private var container = AppContainer.bootstrap()
     @Environment(\.scenePhase) private var scenePhase
 

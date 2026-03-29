@@ -4,7 +4,7 @@ import UserNotifications
 
 @MainActor
 final class WatchNotificationScheduler: NSObject, NotificationScheduling, UNUserNotificationCenterDelegate {
-    private let logger = Logger(subsystem: "com.example.WatchTimer.watchkitapp", category: "scheduler")
+    private let logger = Logger(subsystem: "com.zxu.Reminder.watchkitapp", category: "scheduler")
     private let repository: TimerUnitRepository
     private let historyStore: ReminderHistoryStore
     private let settings: AppSettings

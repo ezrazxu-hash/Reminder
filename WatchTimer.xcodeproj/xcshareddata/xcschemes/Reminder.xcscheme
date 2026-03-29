@@ -15,8 +15,8 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "A50000000000000000000001"
-               BuildableName = "WatchTimer.app"
-               BlueprintName = "WatchTimer"
+               BuildableName = "Reminder.app"
+               BlueprintName = "Reminder"
                ReferencedContainer = "container:WatchTimer.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
@@ -29,8 +29,8 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "A50000000000000000000002"
-               BuildableName = "WatchTimerTests.xctest"
-               BlueprintName = "WatchTimerTests"
+               BuildableName = "ReminderTests.xctest"
+               BlueprintName = "ReminderTests"
                ReferencedContainer = "container:WatchTimer.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
@@ -48,8 +48,8 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "A50000000000000000000002"
-               BuildableName = "WatchTimerTests.xctest"
-               BlueprintName = "WatchTimerTests"
+               BuildableName = "ReminderTests.xctest"
+               BlueprintName = "ReminderTests"
                ReferencedContainer = "container:WatchTimer.xcodeproj">
             </BuildableReference>
          </TestableReference>
@@ -70,8 +70,8 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "A50000000000000000000001"
-            BuildableName = "WatchTimer.app"
-            BlueprintName = "WatchTimer"
+            BuildableName = "Reminder.app"
+            BlueprintName = "Reminder"
             ReferencedContainer = "container:WatchTimer.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
@@ -87,8 +87,8 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "A50000000000000000000001"
-            BuildableName = "WatchTimer.app"
-            BlueprintName = "WatchTimer"
+            BuildableName = "Reminder.app"
+            BlueprintName = "Reminder"
             ReferencedContainer = "container:WatchTimer.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>

@@ -1,6 +1,6 @@
-# WatchTimer
+# Reminder
 
-WatchTimer 是一个 Apple Watch 定时提醒器 MVP。  
+Reminder 是一个 Apple Watch 定时提醒器 MVP。  
 当前版本聚焦在“定时单元 + 固定间隔提醒 + 本地通知调度”这条核心链路，并为后续扩展到 `iPhone + Watch 协同` 预留了架构空间。
 
 ## 产品目标
